@@ -1,1 +1,1 @@
-![screenshot](https://1drv.ms/u/s!Al1yc7g5h8RYoUgfbm_7kWgzHjk5?e=w35eKb)
+![screenshot](https://github.com/CwryW/CwryW.github.io/blob/master/images/2019-08-29%20%20My%20Portfolio%20via%20GitHub%20Pages%20and%20Google%20Lighthouse%205.1.0%20(All%20400%20pts%20%2B%20Pwa).png)
